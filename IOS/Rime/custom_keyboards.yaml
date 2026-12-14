@@ -115,7 +115,7 @@ keyboards:
               character:
                 char: q
             width: available
-            label: Q
+            label: 手 # Q
             swipe:
               - action:
                   character:
@@ -133,7 +133,7 @@ keyboards:
               character:
                 char: w
             width: available
-            label: W
+            label: 田 # W
             swipe:
               - action:
                   character:
@@ -145,7 +145,7 @@ keyboards:
               character:
                 char: e
             width: available
-            label: E
+            label: 水 # E
             swipe:
               - action:
                   character:
@@ -157,7 +157,7 @@ keyboards:
               character:
                 char: r
             width: available
-            label: R
+            label: 口 # R
             swipe:
               - action:
                   character:
@@ -169,7 +169,7 @@ keyboards:
               character:
                 char: t
             width: available
-            label: T
+            label: 廿 # T
             swipe:
               - action:
                   character:
@@ -181,7 +181,7 @@ keyboards:
               character:
                 char: y
             width: available
-            label: Y
+            label: 卜 # Y
             swipe:
               - action:
                   character:
@@ -193,7 +193,7 @@ keyboards:
               character:
                 char: u
             width: available
-            label: U
+            label: 山 # U
             swipe:
               - action:
                   character:
@@ -205,7 +205,7 @@ keyboards:
               character:
                 char: i
             width: available
-            label: I
+            label: 戈 # I
             swipe:
               - action:
                   character:
@@ -217,7 +217,7 @@ keyboards:
               character:
                 char: o
             width: available
-            label: O
+            label: 人 # O
             swipe:
               - action:
                   character:
@@ -229,7 +229,7 @@ keyboards:
               character:
                 char: p
             width: available
-            label: P
+            label: 心 # P
             swipe:
               - action:
                   character:
@@ -245,7 +245,7 @@ keyboards:
               character:
                 char: a
             width: available
-            label: A
+            label: 日 # A
             swipe:
               - action:
                   character:
@@ -263,7 +263,7 @@ keyboards:
               character:
                 char: s
             width: available
-            label: S
+            label: 尸 # S
             swipe:
               - action:
                   character:
@@ -281,7 +281,7 @@ keyboards:
               character:
                 char: d
             width: available
-            label: D
+            label: 木 # D
             swipe:
               - action:
                   character:
@@ -299,7 +299,7 @@ keyboards:
               character:
                 char: f
             width: available
-            label: F
+            label: 火 # F
             swipe:
               - action:
                   character:
@@ -317,7 +317,7 @@ keyboards:
               character:
                 char: g
             width: available
-            label: G
+            label: 土 # G
             swipe:
               - action:
                   character:
@@ -346,7 +346,7 @@ keyboards:
               character:
                 char: h
             width: available
-            label: H
+            label: 竹 # H
             swipe:
               - action:
                   character:
@@ -364,7 +364,7 @@ keyboards:
               character:
                 char: j
             width: available
-            label: J
+            label: 十 # J
             swipe:
               - action:
                   symbol:
@@ -390,7 +390,7 @@ keyboards:
               character:
                 char: k
             width: available
-            label: K
+            label: 大 # K
             swipe:
               - action:
                   symbol:
@@ -408,7 +408,7 @@ keyboards:
               character:
                 char: l
             width: available
-            label: L
+            label: 中 # L
             swipe:
               - action:
                   symbol:
@@ -453,7 +453,7 @@ keyboards:
               character:
                 char: z
             width: available
-            label: Z
+            label: 重 # Z
             swipe:
               - action:
                   character:
@@ -479,7 +479,7 @@ keyboards:
               character:
                 char: x
             width: available
-            label: X
+            label: 難 # X
             swipe:
               # - action:
               #     shortcutCommand: "#剪切"
@@ -498,7 +498,7 @@ keyboards:
               character:
                 char: c
             width: available
-            label: C
+            label: 金 # C
             swipe:
               # - action:
               #     shortcutCommand: "#复制"
@@ -517,7 +517,7 @@ keyboards:
               character:
                 char: v
             width: available
-            label: V
+            label: 女 # V
             swipe:
               - action:
                   shortcutCommand: "#粘贴"
@@ -536,7 +536,7 @@ keyboards:
               character:
                 char: b
             width: available
-            label: B
+            label: 月 # B
             # swipe:
             #   - action:
             #       shortcutCommand: "#RimeSwitcher"
@@ -562,7 +562,7 @@ keyboards:
               character:
                 char: n
             width: available
-            label: N
+            label: 弓 # N
             swipe:
               - action:
                   shortcutCommand: "#换行"
@@ -581,7 +581,7 @@ keyboards:
               character:
                 char: m
             width: available
-            label: M
+            label: 一 # M
             # swipe:
             #   - action:
             #       shortcutCommand: "#行尾"
@@ -1786,7 +1786,7 @@ keyboards:
               character:
                 char: q
             width: available
-            label: Q
+            label: 手 # Q
             swipe:
               - action:
                   character:
@@ -1806,7 +1806,7 @@ keyboards:
               character:
                 char: w
             width: available
-            label: W
+            label: 田 # W
             swipe:
               - action:
                   character:
@@ -1819,7 +1819,7 @@ keyboards:
               character:
                 char: e
             width: available
-            label: E
+            label: 水 # E
             swipe:
               - action:
                   character:
@@ -1832,7 +1832,7 @@ keyboards:
               character:
                 char: r
             width: available
-            label: R
+            label: 口 # R
             swipe:
               - action:
                   character:
@@ -1845,7 +1845,7 @@ keyboards:
               character:
                 char: t
             width: available
-            label: T
+            label: 廿 # T
             swipe:
               - action:
                   character:
@@ -1858,7 +1858,7 @@ keyboards:
               character:
                 char: y
             width: available
-            label: Y
+            label: 卜 # Y
             swipe:
               - action:
                   character:
@@ -1871,7 +1871,7 @@ keyboards:
               character:
                 char: u
             width: available
-            label: U
+            label: 山 # U
             swipe:
               - action:
                   character:
@@ -1884,7 +1884,7 @@ keyboards:
               character:
                 char: i
             width: available
-            label: I
+            label: 戈 # I
             swipe:
               - action:
                   character:
@@ -1897,7 +1897,7 @@ keyboards:
               character:
                 char: o
             width: available
-            label: O
+            label: 人 # O
             swipe:
               - action:
                   character:
@@ -1910,7 +1910,7 @@ keyboards:
               character:
                 char: p
             width: available
-            label: P
+            label: 心 # P
             swipe:
               - action:
                   character:
@@ -1927,7 +1927,7 @@ keyboards:
               character:
                 char: a
             width: available
-            label: A
+            label: 日 # A
             swipe:
               - action:
                   character:
@@ -1947,7 +1947,7 @@ keyboards:
               character:
                 char: s
             width: available
-            label: S
+            label: 尸 # S
             swipe:
               - action:
                   character:
@@ -1967,7 +1967,7 @@ keyboards:
               character:
                 char: d
             width: available
-            label: D
+            label: 木 # D
             swipe:
               - action:
                   character:
@@ -1987,7 +1987,7 @@ keyboards:
               character:
                 char: f
             width: available
-            label: F
+            label: 火 # F
             swipe:
               - action:
                   character:
@@ -2007,7 +2007,7 @@ keyboards:
               character:
                 char: g
             width: available
-            label: G
+            label: 土 # G
             swipe:
               - action:
                   character:
@@ -2037,7 +2037,7 @@ keyboards:
               character:
                 char: h
             width: available
-            label: H
+            label: 竹 # H
             swipe:
               - action:
                   character:
@@ -2057,7 +2057,7 @@ keyboards:
               character:
                 char: j
             width: available
-            label: J
+            label: 十 # J
             swipe:
               - action:
                   symbol:
@@ -2083,7 +2083,7 @@ keyboards:
               character:
                 char: k
             width: available
-            label: K
+            label: 大 # K
             swipe:
               - action:
                   symbol:
@@ -2103,7 +2103,7 @@ keyboards:
               character:
                 char: l
             width: available
-            label: L
+            label: 中 # L
             swipe:
               - action:
                   symbol:
@@ -2150,7 +2150,7 @@ keyboards:
               character:
                 char: z
             width: available
-            label: Z
+            label: 重 # Z
             swipe:
               - action:
                   character:
@@ -2176,7 +2176,7 @@ keyboards:
               character:
                 char: x
             width: available
-            label: X
+            label: 難 # X
             swipe:
               # - action:
               #     shortcutCommand: "#剪切"
@@ -2187,7 +2187,7 @@ keyboards:
               - action:
                   character:
                     char: "："
-                label: X
+                label: 難 # X
                 display: true
                 processByRIME: true
                 direction: up
@@ -2195,7 +2195,7 @@ keyboards:
               character:
                 char: c
             width: available
-            label: C
+            label: 金 # C
             swipe:
               # - action:
               #     shortcutCommand: "#复制"
@@ -2214,7 +2214,7 @@ keyboards:
               character:
                 char: v
             width: available
-            label: V
+            label: 女 # V
             swipe:
               - action:
                   shortcutCommand: "#粘贴"
@@ -2233,7 +2233,7 @@ keyboards:
               character:
                 char: b
             width: available
-            label: B
+            label: 月 # B
             # swipe:
             #   - action:
             #       shortcutCommand: "#RimeSwitcher"
@@ -2259,7 +2259,7 @@ keyboards:
               character:
                 char: n
             width: available
-            label: N
+            label: 弓 # N
             swipe:
               - action:
                   shortcutCommand: "#换行"
@@ -2278,7 +2278,7 @@ keyboards:
               character:
                 char: m
             width: available
-            label: M
+            label: 一 # M
             # swipe:
             #   - action:
             #       shortcutCommand: "#行尾"
@@ -2429,7 +2429,7 @@ keyboards:
               character:
                 char: q
             width: available
-            label: Q
+            label: 手 # Q
             swipe:
               - action:
                   character:
@@ -2447,7 +2447,7 @@ keyboards:
               character:
                 char: w
             width: available
-            label: W
+            label: 田 # W
             swipe:
               - action:
                   character:
@@ -2459,7 +2459,7 @@ keyboards:
               character:
                 char: e
             width: available
-            label: E
+            label: 水 # E
             swipe:
               - action:
                   character:
@@ -2471,7 +2471,7 @@ keyboards:
               character:
                 char: r
             width: available
-            label: R
+            label: 口 # R
             swipe:
               - action:
                   character:
@@ -2483,7 +2483,7 @@ keyboards:
               character:
                 char: t
             width: available
-            label: T
+            label: 廿 # T
             swipe:
               - action:
                   character:
@@ -2495,7 +2495,7 @@ keyboards:
               character:
                 char: y
             width: available
-            label: Y
+            label: 卜 # Y
             swipe:
               - action:
                   character:
@@ -2507,7 +2507,7 @@ keyboards:
               character:
                 char: u
             width: available
-            label: U
+            label: 山 # U
             swipe:
               - action:
                   character:
@@ -2519,7 +2519,7 @@ keyboards:
               character:
                 char: i
             width: available
-            label: I
+            label: 戈 # I
             swipe:
               - action:
                   character:
@@ -2531,7 +2531,7 @@ keyboards:
               character:
                 char: o
             width: available
-            label: O
+            label: 人 # O
             swipe:
               - action:
                   character:
@@ -2543,7 +2543,7 @@ keyboards:
               character:
                 char: p
             width: available
-            label: P
+            label: 心 # P
             swipe:
               - action:
                   character:
@@ -2559,7 +2559,7 @@ keyboards:
               character:
                 char: a
             width: available
-            label: A
+            label: 日 # A
             swipe:
               - action:
                   character:
@@ -2577,7 +2577,7 @@ keyboards:
               character:
                 char: s
             width: available
-            label: S
+            label: 尸 # S
             swipe:
               - action:
                   character:
@@ -2595,7 +2595,7 @@ keyboards:
               character:
                 char: d
             width: available
-            label: D
+            label: 木 # D
             swipe:
               - action:
                   character:
@@ -2613,7 +2613,7 @@ keyboards:
               character:
                 char: f
             width: available
-            label: F
+            label: 火 # F
             swipe:
               - action:
                   character:
@@ -2631,7 +2631,7 @@ keyboards:
               character:
                 char: g
             width: available
-            label: G
+            label: 土 # G
             swipe:
               - action:
                   character:
@@ -2659,7 +2659,7 @@ keyboards:
               character:
                 char: h
             width: available
-            label: H
+            label: 竹 # H
             swipe:
               - action:
                   character:
@@ -2677,7 +2677,7 @@ keyboards:
               character:
                 char: j
             width: available
-            label: J
+            label: 十 # J
             swipe:
               - action:
                   symbol:
@@ -2703,7 +2703,7 @@ keyboards:
               character:
                 char: k
             width: available
-            label: K
+            label: 大 # K
             swipe:
               - action:
                   symbol:
@@ -2721,7 +2721,7 @@ keyboards:
               character:
                 char: l
             width: available
-            label: L
+            label: 中 # L
             swipe:
               - action:
                   symbol:
@@ -2766,7 +2766,7 @@ keyboards:
               character:
                 char: z
             width: available
-            label: Z
+            label: 重 # Z
             swipe:
               - action:
                   character:
@@ -2792,7 +2792,7 @@ keyboards:
               character:
                 char: x
             width: available
-            label: X
+            label: 難 # X
             swipe:
               # - action:
               #     shortcutCommand: "#剪切"
@@ -2811,7 +2811,7 @@ keyboards:
               character:
                 char: c
             width: available
-            label: C
+            label: 金 # C
             swipe:
               # - action:
               #     shortcutCommand: "#复制"
@@ -2830,7 +2830,7 @@ keyboards:
               character:
                 char: v
             width: available
-            label: V
+            label: 女 # V
             swipe:
               - action:
                   shortcutCommand: "#粘贴"
@@ -2849,7 +2849,7 @@ keyboards:
               character:
                 char: b
             width: available
-            label: B
+            label: 月 # B
             # swipe:
             #   - action:
             #       shortcutCommand: "#RimeSwitcher"
@@ -2875,7 +2875,7 @@ keyboards:
               character:
                 char: n
             width: available
-            label: N
+            label: 弓 # N
             swipe:
               - action:
                   shortcutCommand: "#换行"
@@ -2894,7 +2894,7 @@ keyboards:
               character:
                 char: m
             width: available
-            label: M
+            label: 一 # M
             # swipe:
             #   - action:
             #       shortcutCommand: "#行尾"
